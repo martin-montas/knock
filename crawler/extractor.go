@@ -4,7 +4,7 @@ import (
 	"golang.org/x/net/html"
 	"net/url"
 
-	"xcrawl/fetch"
+	"knock/fetch"
 )
 
 func ExtractLinks(doc html.Node, baseUrl url.URL) {

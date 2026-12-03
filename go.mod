@@ -1,4 +1,4 @@
-module nock
+module knock
 
 go 1.24.1
 

@@ -6,8 +6,8 @@ import (
 	"sync"
 	"fmt"
 	"os"
-	"nock/fetch"
-	"nock/utils"
+	"knock/fetch"
+	"knock/utils"
 )
 
 
