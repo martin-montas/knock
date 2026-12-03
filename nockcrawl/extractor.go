@@ -11,7 +11,7 @@ import (
 
 	mapset "github.com/deckarep/golang-set/v2"
 	"golang.org/x/net/html"
-	"nock/httputils"
+	"knock/httputils"
 )
 
 var tags = []string{"a", "link", "base", "area"}
