@@ -1,4 +1,4 @@
-package nockcrawl
+package knockcrawl
 
 import (
 	"bytes"
@@ -9,7 +9,7 @@ import (
 	"os"
 	"sync"
 
-	"nock/httputils"
+	"knock/httputils"
 
 	mapset "github.com/deckarep/golang-set/v2"
 	"golang.org/x/net/html"
@@ -21,7 +21,7 @@ type Href struct {
 	Alive      bool
 }
 
-func (c *NockCrawl) worker(wg *sync.WaitGroup, parsedURL *url.URL, set mapset.Set[string]) {
+func (c *knockCrawl) worker(wg *sync.WaitGroup, parsedURL *url.URL, set mapset.Set[string]) {
 	defer wg.Done()
 
 	for i := 0; i < len(l); i++ {
@@ -54,7 +54,7 @@ func (c *NockCrawl) worker(wg *sync.WaitGroup, parsedURL *url.URL, set mapset.Se
 	}
 }
 
-func (c *NockCrawl) Run(version string) {
+func (c *knockCrawl) Run(version string) {
 	c.Parse(version)
 	c.opt.DisplayBanner()
 	baseURLStatus := httputils.CheckStatuscodeFromURL(c.opt.BaseURL)

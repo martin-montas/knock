@@ -1,4 +1,4 @@
-package nockdir
+package knockdir
 
 import (
 	"fmt"

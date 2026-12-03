@@ -1,9 +1,9 @@
 package cmd
 
 import (
-	"nock/nockcrawl"
+	"knock/knockcrawl"
 	// "nock/nockfuzz"
-	"nock/nockdir"
+	"knock/knockdir"
 )
 
 var Version = "1.0.0"
@@ -14,8 +14,8 @@ type Parser interface {
 
 // modules should be call here
 var registry = map[string]Parser{
-	"dir": &nockdir.NockDir{},
-	"crawl": &nockcrawl.NockCrawl{},
+	"dir": &knockdir.knockDir{},
+	"crawl": &knockcrawl.knockCrawl{},
 	// "fuzz":  &nockfuzz.NockFuzz{},
 }
 

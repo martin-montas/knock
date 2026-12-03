@@ -1,4 +1,4 @@
-package nockcrawl
+package knockcrawl
 
 import (
 	"flag"
@@ -6,12 +6,12 @@ import (
 	"log"
 	"os"
 
-	"nock/httputils"
+	"knock/httputils"
 )
 
 const Reset = "\033[0m"
 
-type NockCrawl struct {
+type KnockCrawl struct {
 	opt    *OptionsCrawl
 	client *httputils.HTTPClient
 	href   *[]Href
@@ -19,7 +19,7 @@ type NockCrawl struct {
 
 // parses the command line for the current
 // type of module
-func (c *NockCrawl) Parse(version string) {
+func (c *KnockCrawl) Parse(version string) {
 	if len(os.Args) < 2 {
 		fmt.Println("Expected 'dir' , 'crawl' or 'version' subcommand")
 		return

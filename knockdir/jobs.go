@@ -1,4 +1,4 @@
-package nockdir
+package knockdir
 
 import (
 	"bufio"
@@ -7,11 +7,11 @@ import (
 	"strings"
 	"sync"
 
-	"nock/httputils"
-	"nock/ioutils"
+	"knock/httputils"
+	"knock/ioutils"
 )
 
-func (d *NockDir) worker(jobs <-chan string, wg *sync.WaitGroup) {
+func (d *knockDir) worker(jobs <-chan string, wg *sync.WaitGroup) {
 	defer wg.Done()
 	for path := range jobs {
 		response, err := d.client.Get(path)
@@ -29,7 +29,7 @@ func (d *NockDir) worker(jobs <-chan string, wg *sync.WaitGroup) {
 	}
 }
 
-func (d *NockDir) Run(version string) {
+func (d *knockDir) Run(version string) {
 	d.Parse(version)
 	d.options.DisplayBanner()
 

@@ -1,4 +1,4 @@
-package nockdir
+package knockdir
 
 import (
 	"flag"
@@ -9,21 +9,21 @@ import (
 	"strings"
 
 	"bufio"
-	"nock/httputils"
+	"knock/httputils"
 )
 
 const Reset = "\033[0m"
 const queueSize = 100
 const scannerMaxSize = 1024 * 1024 * 10 // 10 MB
 
-type NockDir struct {
+type knockDir struct {
 	options *OptionsDir
 	client  *httputils.HTTPClient
 }
 
 const defaultList = "/usr/share/wordlists/dirb/common.txt"
 
-func (d *NockDir) Parse(version string) {
+func (d *knockDir) Parse(version string) {
 	if len(os.Args) < 2 {
 		fmt.Println("Expected 'dir' , 'crawl' or 'version' subcommand")
 		return
