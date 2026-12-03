@@ -1,7 +1,7 @@
 package main
 
 import (
-	"nock/cmd"
+	"knock/cmd"
 )
 
 func main() {
