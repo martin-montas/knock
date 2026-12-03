@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"os"
 
-	"xcrawl/brute"
-	"xcrawl/crawler"
-	"xcrawl/utils"
+	"nock/brute"
+	"nock/crawler"
+	"nock/utils"
 )
 
 const (

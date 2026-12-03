@@ -2,7 +2,7 @@ package crawler
 
 import (
 	"sync"
-	"xcrawl/fetch"
+	"nock/fetch"
 )
 
 func Run(domain string, threads int) {

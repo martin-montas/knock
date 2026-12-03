@@ -6,8 +6,8 @@ import (
 	"sync"
 	"fmt"
 	"os"
-	"xcrawl/fetch"
-	"xcrawl/utils"
+	"nock/fetch"
+	"nock/utils"
 )
 
 
